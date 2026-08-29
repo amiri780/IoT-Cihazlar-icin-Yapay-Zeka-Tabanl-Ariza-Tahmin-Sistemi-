@@ -73,7 +73,7 @@ Tarayıcıda `http://localhost:8501` otomatik açılır.
 
 ## ⚠️ Not
 
-Bu proje bir demo/staj sistemidir; sentetik veriyle eğitilmiştir ve gerçek üretim/bakım kararları için doğrudan kullanılmamalıdır.
+Bu proje bir demo/staj sistemidir; sentetik veriyle eğitilmiştir
 
 ## 📄 Lisans
 
