@@ -1,0 +1,21 @@
+# Üretilen veri / model çıktıları (notebook çalıştırılınca yeniden oluşur)
+data/
+figures/
+*.joblib
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
